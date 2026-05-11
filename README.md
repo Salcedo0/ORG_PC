@@ -1,6 +1,7 @@
-# Maze Intelligence — Planeación del Proyecto
+# guerra mundial z Batalla de jerusalen — Planeación del Proyecto
 **Curso:** Organización de Computadores  
 **Universidad:** EAFIT  
+**Juan Andres Salcedo**
 **Entrega final:** 28 de mayo · Sustentación: 29 de mayo
 
 ---
