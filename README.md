@@ -1,4 +1,4 @@
-# guerra mundial z Batalla de jerusalen — Planeación del Proyecto
+# Guerra Mundial z Batalla de jerusalen — Planeación del Proyecto
 **Curso:** Organización de Computadores  
 **Universidad:** EAFIT  
 **Juan Andres Salcedo**
